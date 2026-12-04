@@ -20,3 +20,4 @@ packages = ["llm_eval"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+pythonpath = ["."]
