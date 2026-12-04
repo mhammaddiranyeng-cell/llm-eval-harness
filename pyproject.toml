@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "llm-eval-harness"
+version = "0.1.0"
+description = "Lightweight eval harness for LLM apps: YAML cases, deterministic and LLM-judge graders, HTML reports."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Mhammad Ali Dirany" }]
+dependencies = ["anthropic>=0.75", "pyyaml>=6.0"]
+
+[project.scripts]
+llm-eval = "llm_eval.cli:main"
+
+[tool.setuptools]
+packages = ["llm_eval"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
